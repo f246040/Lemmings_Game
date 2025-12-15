@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lemmings_Game/Lemmings_Game.vcxproj" Id="9b8163b3-823c-4af2-a3d5-0ceb5dcdc32f" />
+</Solution>
